@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Copy All Selected Tab URLs",
+  "version": "1.0",
+  "description": "Copy URLs from selected or all open tabs with one click or keyboard shortcut. Save history for quick access later.",
+  "permissions": [
+    "tabs",
+    "clipboardWrite",
+    "storage",
+    "windows"
+  ],
+  "commands": {
+    "copy-selected-tabs": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+C",
+        "mac": "Command+Shift+C"
+      },
+      "description": "Copy URLs from selected tabs"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Copy All Selected Tab URLs",
+    "default_popup": "popup.html"
+  }
+}
